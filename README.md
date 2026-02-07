@@ -210,7 +210,7 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
 ## 👥 Auteurs
 
-- **Roqia Benaboud** - *Développement initial* - [benaboud-roqia](https://github.com/benaboud-roqia)
+- **Roqia Benaboud** - *Développement initial* - [benaboud-roqia](https://github.com/benaboud-roqia) et benaboud SalahEddine
 
 ## 🙏 Remerciements
 
@@ -218,11 +218,7 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 - MediaPipe pour l'inspiration de la détection de mains
 - La communauté Flutter pour les packages
 
-## 📞 Contact
 
-Pour toute question ou suggestion :
-- GitHub : [@benaboud-roqia](https://github.com/benaboud-roqia)
-- Email : benaboud.roqia@example.com
 
 ---
 
