@@ -210,7 +210,7 @@ Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
 ## 👥 Auteurs
 
-- **Roqia Benaboud** - *Développement initial* - [benaboud-roqia](https://github.com/benaboud-roqia) et benaboud SalahEddine
+- **Roqia Benaboud** - *Développement initial* - [benaboud-roqia](https://github.com/benaboud-roqia) et benaboud SalahEddine et celine 
 
 ## 🙏 Remerciements
 
